@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+.header-all-content.grid-rows-3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+ul.header-menu-main.flex.justify-between {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+}
+
+.container {
+    margin: 0 auto;
+}
+
+
+p.text-center.subtext {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.row.row-cols-5 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.about-container.about-container.row.row-cols-2.img-fluid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+}
+
+.row.row-cols-4 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.row.row-cols-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+
+.row.row-cols-6 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.row.row-cols-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.active_ah, .active {
+    color: blue;
+    /* text-decoration: underline; */
+}
